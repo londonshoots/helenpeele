@@ -3,40 +3,45 @@
  "definitions": [{
  "automaticZoomSpeed": 10,
  "initialPosition": {
-  "yaw": 54.35,
+  "yaw": -42.63,
   "class": "PanoramaCameraPosition",
   "pitch": 0
  },
- "id": "camera_29FBADBC_3DCB_2BED_41CA_8BF918400B3E",
+ "id": "camera_69C9DC7A_5E48_E06B_41B4_024285233B9A",
  "class": "PanoramaCamera",
- "initialSequence": "this.sequence_29FBBDBC_3DCB_2BED_41AF_CF606A4CDAD6"
-},
-{
- "gyroscopeEnabled": true,
- "buttonCardboardView": [
-  "this.IconButton_EF7806FA_E38F_8606_41E5_5C4557EBCACB",
-  "this.IconButton_1B9ADD00_16C4_0505_41B4_B043CA1AA270"
- ],
- "buttonToggleHotspots": "this.IconButton_EEEB3760_E38B_8603_41D6_FE6B11A3DA96",
- "displayPlaybackBar": true,
- "viewerArea": "this.MainViewer",
- "id": "MainViewerPanoramaPlayer",
- "touchControlMode": "drag_rotation",
- "gyroscopeVerticalDraggingEnabled": true,
- "class": "PanoramaPlayer",
- "buttonToggleGyroscope": "this.IconButton_EE9FBAB2_E389_8E06_41D7_903ABEDD153A",
- "mouseControlMode": "drag_rotation"
-},
-{
- "automaticZoomSpeed": 10,
- "initialPosition": {
-  "yaw": -58.7,
-  "class": "PanoramaCameraPosition",
-  "pitch": 0
- },
- "id": "camera_2F658E81_3DCB_2997_41A7_A032E6E24AAC",
- "class": "PanoramaCamera",
- "initialSequence": "this.sequence_2F659E81_3DCB_2997_41AC_E5E66668B974"
+ "initialSequence": {
+  "movements": [
+   {
+    "targetYaw": -133.43,
+    "pitchSpeed": 19.98,
+    "path": "shortest",
+    "targetPitch": -60.78,
+    "yawSpeed": 39.13,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": -50.52,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -19.95,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": 138.21,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -10.36,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   }
+  ],
+  "restartMovementOnUserInteraction": false,
+  "class": "PanoramaCameraSequence"
+ }
 },
 {
  "items": [
@@ -118,57 +123,70 @@
 {
  "automaticZoomSpeed": 10,
  "initialPosition": {
-  "yaw": -39.26,
+  "yaw": -133.43,
   "class": "PanoramaCameraPosition",
-  "pitch": 0
- },
- "id": "camera_2998CDE7_3DCB_2B9B_41B4_15EE15D74D17",
- "class": "PanoramaCamera",
- "initialSequence": "this.sequence_2998EDE7_3DCB_2B9B_41C4_37975CE38CBF"
-},
-{
- "automaticZoomSpeed": 10,
- "initialPosition": {
-  "yaw": -142.64,
-  "class": "PanoramaCameraPosition",
-  "pitch": 0.44
- },
- "id": "panorama_375DE19F_3C48_1D78_417D_FFF2AB368155_camera",
- "class": "PanoramaCamera",
- "initialSequence": "this.sequence_1E57B4AE_3DCB_E55A_41C2_8A76B5098E3D"
-},
-{
- "automaticZoomSpeed": 10,
- "initialPosition": {
-  "yaw": -119.04,
-  "class": "PanoramaCameraPosition",
-  "pitch": -56.68
+  "pitch": -60.78
  },
  "id": "panorama_3755B13A_3C48_7D57_41AA_CE54B1E89D6E_camera",
  "class": "PanoramaCamera",
- "initialSequence": "this.sequence_1E5454AC_3DCB_E55E_41BE_FACDA9B927FC"
+ "initialSequence": {
+  "movements": [
+   {
+    "targetYaw": -50.52,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -19.95,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": 138.21,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -10.36,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   }
+  ],
+  "restartMovementOnUserInteraction": false,
+  "class": "PanoramaCameraSequence"
+ }
 },
 {
  "automaticZoomSpeed": 10,
  "initialPosition": {
-  "yaw": 149.1,
+  "yaw": 156.62,
   "class": "PanoramaCameraPosition",
-  "pitch": 2.58
+  "pitch": -0.5
  },
  "id": "panorama_375C231D_3C48_1D47_41B9_CCFAECF68156_camera",
  "class": "PanoramaCamera",
- "initialSequence": "this.sequence_1E57F4AE_3DCB_E55A_41B4_653E7BE0B499"
-},
-{
- "automaticZoomSpeed": 10,
- "initialPosition": {
-  "yaw": -49.31,
-  "class": "PanoramaCameraPosition",
-  "pitch": 0
- },
- "id": "camera_2F2EFEDA_3DCB_29B5_41C9_6318AE89C6E0",
- "class": "PanoramaCamera",
- "initialSequence": "this.sequence_2F2E8EDA_3DCB_29B5_41B7_61344A183D18"
+ "initialSequence": {
+  "movements": [
+   {
+    "targetYaw": -102.25,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -61.74,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": 65.59,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -6.25,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   }
+  ],
+  "restartMovementOnUserInteraction": false,
+  "class": "PanoramaCameraSequence"
+ }
 },
 {
  "rotationY": 0,
@@ -199,15 +217,156 @@
  "pitch": -1.98
 },
 {
+ "fontFamily": "Arial",
+ "rollOverFontColor": "#FFFFFF",
+ "selectedFontColor": "#FFFFFF",
+ "children": [
+  {
+   "label": "1.Entrance",
+   "class": "MenuItem",
+   "click": "this.mainPlayList.set('selectedIndex', 0)"
+  },
+  {
+   "label": "2.Sitting Room",
+   "class": "MenuItem",
+   "click": "this.mainPlayList.set('selectedIndex', 1)"
+  },
+  {
+   "label": "3.Stairs Landing",
+   "class": "MenuItem",
+   "click": "this.mainPlayList.set('selectedIndex', 2)"
+  },
+  {
+   "label": "4.Kitchen",
+   "class": "MenuItem",
+   "click": "this.mainPlayList.set('selectedIndex', 3)"
+  },
+  {
+   "label": "5.Hallway",
+   "class": "MenuItem",
+   "click": "this.mainPlayList.set('selectedIndex', 4)"
+  },
+  {
+   "label": "6.Ground Floor Wet Shower & Toilet",
+   "class": "MenuItem",
+   "click": "this.mainPlayList.set('selectedIndex', 5)"
+  },
+  {
+   "label": "7.Back Garden",
+   "class": "MenuItem",
+   "click": "this.mainPlayList.set('selectedIndex', 6)"
+  },
+  {
+   "label": "8.Stairs",
+   "class": "MenuItem",
+   "click": "this.mainPlayList.set('selectedIndex', 7)"
+  },
+  {
+   "label": "9.Bedroom",
+   "class": "MenuItem",
+   "click": "this.mainPlayList.set('selectedIndex', 8)"
+  },
+  {
+   "label": "10.Ensuite Toilet",
+   "class": "MenuItem",
+   "click": "this.mainPlayList.set('selectedIndex', 9)"
+  }
+ ],
+ "label": "Media",
+ "id": "Menu_68640B83_5E48_E09A_41CE_BC0D329F4571",
+ "backgroundColor": "#404040",
+ "opacity": 0.4,
+ "rollOverBackgroundColor": "#000000",
+ "class": "Menu",
+ "rollOverOpacity": 0.8,
+ "selectedBackgroundColor": "#202020",
+ "fontColor": "#FFFFFF"
+},
+{
  "automaticZoomSpeed": 10,
  "initialPosition": {
-  "yaw": 102.12,
+  "yaw": -160.2,
   "class": "PanoramaCameraPosition",
-  "pitch": -11.74
+  "pitch": 0
+ },
+ "id": "camera_69D77C5B_5E48_E7A9_41CB_917EA12FA014",
+ "class": "PanoramaCamera",
+ "initialSequence": {
+  "movements": [
+   {
+    "targetYaw": -175.82,
+    "pitchSpeed": 5.13,
+    "path": "shortest",
+    "targetPitch": -6.49,
+    "yawSpeed": 9.29,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": -113.21,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -26.8,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": 126.91,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -13.44,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": 18.67,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -7.62,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   }
+  ],
+  "restartMovementOnUserInteraction": false,
+  "class": "PanoramaCameraSequence"
+ }
+},
+{
+ "automaticZoomSpeed": 10,
+ "initialPosition": {
+  "yaw": 158.97,
+  "class": "PanoramaCameraPosition",
+  "pitch": -16.87
  },
  "id": "panorama_375C3B2E_3C48_ED41_41B5_7A85BF4B4DA3_camera",
  "class": "PanoramaCamera",
- "initialSequence": "this.sequence_1E57C4AE_3DCB_E55A_41A9_B65C0A5989CA"
+ "initialSequence": {
+  "movements": [
+   {
+    "targetYaw": -37.85,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -12.07,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": -162.19,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -6.59,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   }
+  ],
+  "restartMovementOnUserInteraction": false,
+  "class": "PanoramaCameraSequence"
+ }
 },
 {
  "adjacentPanoramas": [
@@ -227,7 +386,7 @@
  "pitch": 0,
  "partial": false,
  "class": "Panorama",
- "cardboardMenu": "this.Menu_29D61D92_3DCB_2BB5_41A0_F8F2195A9ED0",
+ "cardboardMenu": "this.Menu_68640B83_5E48_E09A_41CE_BC0D329F4571",
  "hfovMax": 130,
  "frames": [
   {
@@ -507,6 +666,40 @@
  ]
 },
 {
+ "automaticZoomSpeed": 10,
+ "initialPosition": {
+  "yaw": -133.22,
+  "class": "PanoramaCameraPosition",
+  "pitch": 0
+ },
+ "id": "camera_69A50C3B_5E48_E7EA_41B5_6AA47C0D832C",
+ "class": "PanoramaCamera",
+ "initialSequence": {
+  "movements": [
+   {
+    "targetYaw": 47.01,
+    "pitchSpeed": 34.21,
+    "path": "shortest",
+    "targetPitch": -40.69,
+    "yawSpeed": 67.74,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": 121.08,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": 9.16,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   }
+  ],
+  "restartMovementOnUserInteraction": false,
+  "class": "PanoramaCameraSequence"
+ }
+},
+{
  "items": [
   {
    "media": "this.panorama_3795623B_3C48_FFA8_41C0_6D37BB1F7AA4",
@@ -585,13 +778,36 @@
 {
  "automaticZoomSpeed": 10,
  "initialPosition": {
-  "yaw": 133.23,
+  "yaw": -58.7,
   "class": "PanoramaCameraPosition",
   "pitch": 0
  },
- "id": "camera_2F17BE9E_3DCB_29AD_4195_72F7A51415B3",
+ "id": "camera_69FABC9A_5E48_E0AA_41CB_8B61F7491C28",
  "class": "PanoramaCamera",
- "initialSequence": "this.sequence_2F144E9E_3DCB_29AD_41C3_A8236A5D0B6B"
+ "initialSequence": {
+  "movements": [
+   {
+    "targetYaw": 47.01,
+    "pitchSpeed": 21.36,
+    "path": "shortest",
+    "targetPitch": -40.69,
+    "yawSpeed": 41.92,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": 121.08,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": 9.16,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   }
+  ],
+  "restartMovementOnUserInteraction": false,
+  "class": "PanoramaCameraSequence"
+ }
 },
 {
  "adjacentPanoramas": [
@@ -618,7 +834,7 @@
  "pitch": 0,
  "partial": false,
  "class": "Panorama",
- "cardboardMenu": "this.Menu_29D61D92_3DCB_2BB5_41A0_F8F2195A9ED0",
+ "cardboardMenu": "this.Menu_68640B83_5E48_E09A_41CE_BC0D329F4571",
  "hfovMax": 130,
  "frames": [
   {
@@ -900,7 +1116,7 @@
  "displayOriginPosition": {
   "hfov": 165,
   "stereographicFactor": 0.4,
-  "yaw": -92.32,
+  "yaw": -25.19,
   "class": "RotationalCameraDisplayPosition",
   "pitch": -90
  },
@@ -912,7 +1128,7 @@
    "duration": 1000
   },
   {
-   "targetPitch": -10.99,
+   "targetPitch": -6.87,
    "targetStereographicFactor": 0,
    "easing": "cubic_in_out",
    "class": "TargetRotationalCameraDisplayMovement",
@@ -920,13 +1136,27 @@
   }
  ],
  "initialPosition": {
-  "yaw": -92.32,
+  "yaw": -25.19,
   "class": "PanoramaCameraPosition",
-  "pitch": -10.99
+  "pitch": -6.87
  },
  "id": "panorama_3795623B_3C48_FFA8_41C0_6D37BB1F7AA4_camera",
  "class": "PanoramaCamera",
- "initialSequence": "this.sequence_1E26C489_3DCB_E559_41A0_EEC60378071F"
+ "initialSequence": {
+  "movements": [
+   {
+    "targetYaw": -62.17,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -5.91,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   }
+  ],
+  "restartMovementOnUserInteraction": false,
+  "class": "PanoramaCameraSequence"
+ }
 },
 {
  "autoplay": true,
@@ -944,24 +1174,88 @@
 {
  "automaticZoomSpeed": 10,
  "initialPosition": {
-  "yaw": 32.99,
+  "yaw": -17.69,
   "class": "PanoramaCameraPosition",
-  "pitch": 0
+  "pitch": -30.09
  },
- "id": "camera_2F7BAE47_3DCB_289B_41A1_7AD9D033BFE6",
+ "id": "panorama_375C06BB_3C48_6744_41C7_FA16047F7BCA_camera",
  "class": "PanoramaCamera",
- "initialSequence": "this.sequence_2F7BBE47_3DCB_289B_41CE_C4B5A26660D2"
+ "initialSequence": {
+  "movements": [
+   {
+    "targetYaw": 57.03,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -0.09,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": -165.61,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -28.17,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": -92.31,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -13.44,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   }
+  ],
+  "restartMovementOnUserInteraction": false,
+  "class": "PanoramaCameraSequence"
+ }
 },
 {
  "automaticZoomSpeed": 10,
  "initialPosition": {
-  "yaw": -145.33,
+  "yaw": -175.82,
   "class": "PanoramaCameraPosition",
-  "pitch": -1.7
+  "pitch": -6.49
  },
  "id": "panorama_37531EF1_3C48_24CE_419B_1C397EE6D8F3_camera",
  "class": "PanoramaCamera",
- "initialSequence": "this.sequence_1E5784AE_3DCB_E55A_4180_B1417D025080"
+ "initialSequence": {
+  "movements": [
+   {
+    "targetYaw": -113.21,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -26.8,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": 126.91,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -13.44,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": 18.67,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -7.62,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   }
+  ],
+  "restartMovementOnUserInteraction": false,
+  "class": "PanoramaCameraSequence"
+ }
 },
 {
  "id": "ImageResource_239B8388_3C48_7C54_41C5_503C3E3D5C8C",
@@ -1011,7 +1305,7 @@
  "pitch": 0,
  "partial": false,
  "class": "Panorama",
- "cardboardMenu": "this.Menu_29D61D92_3DCB_2BB5_41A0_F8F2195A9ED0",
+ "cardboardMenu": "this.Menu_68640B83_5E48_E09A_41CE_BC0D329F4571",
  "hfovMax": 130,
  "frames": [
   {
@@ -1291,13 +1585,27 @@
 {
  "automaticZoomSpeed": 10,
  "initialPosition": {
-  "yaw": 177.24,
+  "yaw": -35.49,
   "class": "PanoramaCameraPosition",
-  "pitch": -1.44
+  "pitch": -5.55
  },
  "id": "panorama_375C3D82_3C48_253F_41CE_1ED177B60F49_camera",
  "class": "PanoramaCamera",
- "initialSequence": "this.sequence_1E57E4AE_3DCB_E55A_41B6_A150DBF076A5"
+ "initialSequence": {
+  "movements": [
+   {
+    "targetYaw": 144.72,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -2.14,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   }
+  ],
+  "restartMovementOnUserInteraction": false,
+  "class": "PanoramaCameraSequence"
+ }
 },
 {
  "rotationY": 0,
@@ -1328,28 +1636,6 @@
  "pitch": 0.03
 },
 {
- "automaticZoomSpeed": 10,
- "initialPosition": {
-  "yaw": 99.81,
-  "class": "PanoramaCameraPosition",
-  "pitch": -36.94
- },
- "id": "panorama_375C06BB_3C48_6744_41C7_FA16047F7BCA_camera",
- "class": "PanoramaCamera",
- "initialSequence": "this.sequence_1E57A4AE_3DCB_E55A_41B0_5FF919411F6B"
-},
-{
- "automaticZoomSpeed": 10,
- "initialPosition": {
-  "yaw": -117.99,
-  "class": "PanoramaCameraPosition",
-  "pitch": 0
- },
- "id": "camera_2F025EBC_3DCB_29ED_41B5_CF9C558E77CE",
- "class": "PanoramaCamera",
- "initialSequence": "this.sequence_2F026EBC_3DCB_29ED_41BC_6BA0AC5A4A75"
-},
-{
  "adjacentPanoramas": [
   {
    "backwardYaw": -133.02,
@@ -1374,7 +1660,7 @@
  "pitch": 0,
  "partial": false,
  "class": "Panorama",
- "cardboardMenu": "this.Menu_29D61D92_3DCB_2BB5_41A0_F8F2195A9ED0",
+ "cardboardMenu": "this.Menu_68640B83_5E48_E09A_41CE_BC0D329F4571",
  "hfovMax": 130,
  "frames": [
   {
@@ -1655,13 +1941,83 @@
 {
  "automaticZoomSpeed": 10,
  "initialPosition": {
-  "yaw": -42.63,
+  "yaw": 46.98,
   "class": "PanoramaCameraPosition",
   "pitch": 0
  },
- "id": "camera_2F1C5E90_3DCB_29B5_41BE_E65CEA3CDD4D",
+ "id": "camera_6930FD45_5E48_E199_4197_633AC62DB136",
  "class": "PanoramaCamera",
- "initialSequence": "this.sequence_2F1C7E90_3DCB_29B5_41C9_9FE0553ECA24"
+ "initialSequence": {
+  "movements": [
+   {
+    "targetYaw": -134.08,
+    "pitchSpeed": 36.51,
+    "path": "shortest",
+    "targetPitch": -1.27,
+    "yawSpeed": 72.34,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": -52.24,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -1.11,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   }
+  ],
+  "restartMovementOnUserInteraction": false,
+  "class": "PanoramaCameraSequence"
+ }
+},
+{
+ "automaticZoomSpeed": 10,
+ "initialPosition": {
+  "yaw": 119.76,
+  "class": "PanoramaCameraPosition",
+  "pitch": 0
+ },
+ "id": "camera_690F3D04_5E48_E19F_41AD_39246CDA1D74",
+ "class": "PanoramaCamera",
+ "initialSequence": {
+  "movements": [
+   {
+    "targetYaw": -134.08,
+    "pitchSpeed": 50.78,
+    "path": "shortest",
+    "targetPitch": -1.27,
+    "yawSpeed": 101.02,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": -52.24,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -1.11,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   }
+  ],
+  "restartMovementOnUserInteraction": false,
+  "class": "PanoramaCameraSequence"
+ }
+},
+{
+ "autoplay": true,
+ "audio": {
+  "oggUrl": "media/audio_66CE8A0E_5E5F_2394_41CA_6EE52C9FFEDF.ogg",
+  "mp3Url": "media/audio_66CE8A0E_5E5F_2394_41CA_6EE52C9FFEDF.mp3",
+  "class": "AudioResource"
+ },
+ "id": "audio_66CE8A0E_5E5F_2394_41CA_6EE52C9FFEDF",
+ "class": "MediaAudio",
+ "data": {
+  "label": "Oliver Shanti-Water"
+ }
 },
 {
  "rotationY": 0,
@@ -1692,6 +2048,40 @@
  "pitch": -2.2
 },
 {
+ "automaticZoomSpeed": 10,
+ "initialPosition": {
+  "yaw": 129.81,
+  "class": "PanoramaCameraPosition",
+  "pitch": 0
+ },
+ "id": "camera_69409DA4_5E48_E09E_41CC_0D57829187D4",
+ "class": "PanoramaCamera",
+ "initialSequence": {
+  "movements": [
+   {
+    "targetYaw": -25.19,
+    "pitchSpeed": 68.33,
+    "path": "shortest",
+    "targetPitch": -6.87,
+    "yawSpeed": 136.28,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": -62.17,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -5.91,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   }
+  ],
+  "restartMovementOnUserInteraction": false,
+  "class": "PanoramaCameraSequence"
+ }
+},
+{
  "adjacentPanoramas": [
   {
    "backwardYaw": 130.69,
@@ -1709,7 +2099,7 @@
  "pitch": 0,
  "partial": false,
  "class": "Panorama",
- "cardboardMenu": "this.Menu_29D61D92_3DCB_2BB5_41A0_F8F2195A9ED0",
+ "cardboardMenu": "this.Menu_68640B83_5E48_E09A_41CE_BC0D329F4571",
  "hfovMax": 130,
  "frames": [
   {
@@ -1995,18 +2385,18 @@
 {
  "adjacentPanoramas": [
   {
-   "backwardYaw": -87.87,
-   "yaw": 83.46,
-   "class": "AdjacentPanorama",
-   "distance": 1,
-   "panorama": "this.panorama_375C06BB_3C48_6744_41C7_FA16047F7BCA"
-  },
-  {
    "backwardYaw": 62.01,
    "yaw": -147.01,
    "class": "AdjacentPanorama",
    "distance": 1,
    "panorama": "this.panorama_375C231D_3C48_1D47_41B9_CCFAECF68156"
+  },
+  {
+   "backwardYaw": -87.87,
+   "yaw": 83.46,
+   "class": "AdjacentPanorama",
+   "distance": 1,
+   "panorama": "this.panorama_375C06BB_3C48_6744_41C7_FA16047F7BCA"
   },
   {
    "backwardYaw": 148.43,
@@ -2024,7 +2414,7 @@
  "pitch": 0,
  "partial": false,
  "class": "Panorama",
- "cardboardMenu": "this.Menu_29D61D92_3DCB_2BB5_41A0_F8F2195A9ED0",
+ "cardboardMenu": "this.Menu_68640B83_5E48_E09A_41CE_BC0D329F4571",
  "hfovMax": 130,
  "frames": [
   {
@@ -2304,6 +2694,49 @@
  ]
 },
 {
+ "automaticZoomSpeed": 10,
+ "initialPosition": {
+  "yaw": -96.54,
+  "class": "PanoramaCameraPosition",
+  "pitch": 0
+ },
+ "id": "camera_69013D23_5E48_E199_41CE_3BB875E139A2",
+ "class": "PanoramaCamera",
+ "initialSequence": {
+  "movements": [
+   {
+    "targetYaw": 158.97,
+    "pitchSpeed": 21.88,
+    "path": "shortest",
+    "targetPitch": -16.87,
+    "yawSpeed": 42.95,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": -37.85,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -12.07,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": -162.19,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -6.59,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   }
+  ],
+  "restartMovementOnUserInteraction": false,
+  "class": "PanoramaCameraSequence"
+ }
+},
+{
  "id": "ImageResource_23872373_3C48_7CB4_41C8_ABB477A5450C",
  "class": "ImageResource",
  "levels": [
@@ -2410,6 +2843,40 @@
  "class": "PlayList"
 },
 {
+ "automaticZoomSpeed": 10,
+ "initialPosition": {
+  "yaw": -31.57,
+  "class": "PanoramaCameraPosition",
+  "pitch": 0
+ },
+ "id": "camera_69868BDB_5E48_E0AA_419F_F281CC279328",
+ "class": "PanoramaCamera",
+ "initialSequence": {
+  "movements": [
+   {
+    "targetYaw": -35.49,
+    "pitchSpeed": 1.6,
+    "path": "shortest",
+    "targetPitch": -5.55,
+    "yawSpeed": 2.22,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": 144.72,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -2.14,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   }
+  ],
+  "restartMovementOnUserInteraction": false,
+  "class": "PanoramaCameraSequence"
+ }
+},
+{
  "rotationY": 0,
  "rotationX": 0,
  "yaw": -45.09,
@@ -2440,18 +2907,18 @@
 {
  "adjacentPanoramas": [
   {
-   "backwardYaw": 121.3,
-   "yaw": -125.65,
-   "class": "AdjacentPanorama",
-   "distance": 1,
-   "panorama": "this.panorama_37547F1A_3C48_254B_41C3_3E7B58260973"
-  },
-  {
    "backwardYaw": 137.37,
    "yaw": -46.77,
    "class": "AdjacentPanorama",
    "distance": 1,
    "panorama": "this.panorama_3755B13A_3C48_7D57_41AA_CE54B1E89D6E"
+  },
+  {
+   "backwardYaw": 121.3,
+   "yaw": -125.65,
+   "class": "AdjacentPanorama",
+   "distance": 1,
+   "panorama": "this.panorama_37547F1A_3C48_254B_41C3_3E7B58260973"
   }
  ],
  "hfovMin": "135%",
@@ -2462,7 +2929,7 @@
  "pitch": 0,
  "partial": false,
  "class": "Panorama",
- "cardboardMenu": "this.Menu_29D61D92_3DCB_2BB5_41A0_F8F2195A9ED0",
+ "cardboardMenu": "this.Menu_68640B83_5E48_E09A_41CE_BC0D329F4571",
  "hfovMax": 130,
  "frames": [
   {
@@ -2753,37 +3220,124 @@
   "class": "PanoramaCameraPosition",
   "pitch": 0
  },
- "id": "camera_2F0F6EAE_3DCB_29ED_41BB_DCC7BCAE9773",
+ "id": "camera_69917BBE_5E48_E0EA_41C4_2BE4247C1F43",
  "class": "PanoramaCamera",
- "initialSequence": "this.sequence_2F0F7EAE_3DCB_29ED_41B3_9FC5EE7A1007"
-},
-{
- "automaticZoomSpeed": 10,
- "initialPosition": {
-  "yaw": 49.42,
-  "class": "PanoramaCameraPosition",
-  "pitch": -11.92
- },
- "id": "panorama_37547F1A_3C48_254B_41C3_3E7B58260973_camera",
- "class": "PanoramaCamera",
- "initialSequence": "this.sequence_1E5404AE_3DCB_E55A_41B1_DB14260C3BFB"
-},
-{
- "automaticZoomSpeed": 10,
- "initialPosition": {
-  "yaw": 129.81,
-  "class": "PanoramaCameraPosition",
-  "pitch": 0
- },
- "id": "camera_2F6DAE73_3DCB_297B_41C3_8053C432E6B7",
- "class": "PanoramaCamera",
- "initialSequence": "this.sequence_2F6DBE73_3DCB_297B_41C9_87D0A05DCD57"
+ "initialSequence": {
+  "movements": [
+   {
+    "targetYaw": -17.69,
+    "pitchSpeed": 23.7,
+    "path": "shortest",
+    "targetPitch": -30.09,
+    "yawSpeed": 46.61,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": 57.03,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -0.09,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": -165.61,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -28.17,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": -92.31,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -13.44,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   }
+  ],
+  "restartMovementOnUserInteraction": false,
+  "class": "PanoramaCameraSequence"
+ }
 },
 {
  "easing": "linear",
  "id": "effect_18647AD7_3C48_22B6_41B0_45A8E5F85A17",
  "class": "FadeInEffect",
  "duration": 3000
+},
+{
+ "automaticZoomSpeed": 10,
+ "initialPosition": {
+  "yaw": -117.99,
+  "class": "PanoramaCameraPosition",
+  "pitch": 0
+ },
+ "id": "camera_699A3B9C_5E48_E0AF_41C5_C853EAB8218E",
+ "class": "PanoramaCamera",
+ "initialSequence": {
+  "movements": [
+   {
+    "targetYaw": 156.62,
+    "pitchSpeed": 17.57,
+    "path": "shortest",
+    "targetPitch": -0.5,
+    "yawSpeed": 34.29,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": -102.25,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -61.74,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": 65.59,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -6.25,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   }
+  ],
+  "restartMovementOnUserInteraction": false,
+  "class": "PanoramaCameraSequence"
+ }
+},
+{
+ "automaticZoomSpeed": 10,
+ "initialPosition": {
+  "yaw": 47.01,
+  "class": "PanoramaCameraPosition",
+  "pitch": -40.69
+ },
+ "id": "panorama_37547F1A_3C48_254B_41C3_3E7B58260973_camera",
+ "class": "PanoramaCamera",
+ "initialSequence": {
+  "movements": [
+   {
+    "targetYaw": 121.08,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": 9.16,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   }
+  ],
+  "restartMovementOnUserInteraction": false,
+  "class": "PanoramaCameraSequence"
+ }
 },
 {
  "adjacentPanoramas": [
@@ -2810,7 +3364,7 @@
  "pitch": 0,
  "partial": false,
  "class": "Panorama",
- "cardboardMenu": "this.Menu_29D61D92_3DCB_2BB5_41A0_F8F2195A9ED0",
+ "cardboardMenu": "this.Menu_68640B83_5E48_E09A_41CE_BC0D329F4571",
  "hfovMax": 130,
  "frames": [
   {
@@ -3091,17 +3645,6 @@
  ]
 },
 {
- "automaticZoomSpeed": 10,
- "initialPosition": {
-  "yaw": 119.76,
-  "class": "PanoramaCameraPosition",
-  "pitch": 0
- },
- "id": "camera_298FEDF6_3DCB_2B7D_41C5_D4703B671F02",
- "class": "PanoramaCamera",
- "initialSequence": "this.sequence_298F8DF6_3DCB_2B7D_41C5_58A53F099B3F"
-},
-{
  "adjacentPanoramas": [
   {
    "backwardYaw": -147.01,
@@ -3119,7 +3662,7 @@
  "pitch": 0,
  "partial": false,
  "class": "Panorama",
- "cardboardMenu": "this.Menu_29D61D92_3DCB_2BB5_41A0_F8F2195A9ED0",
+ "cardboardMenu": "this.Menu_68640B83_5E48_E09A_41CE_BC0D329F4571",
  "hfovMax": 130,
  "frames": [
   {
@@ -3399,6 +3942,13 @@
 {
  "adjacentPanoramas": [
   {
+   "backwardYaw": 140.74,
+   "yaw": -60.24,
+   "class": "AdjacentPanorama",
+   "distance": 1,
+   "panorama": "this.panorama_375C06BB_3C48_6744_41C7_FA16047F7BCA"
+  },
+  {
    "backwardYaw": 46.78,
    "yaw": -133.02,
    "class": "AdjacentPanorama",
@@ -3411,13 +3961,6 @@
    "class": "AdjacentPanorama",
    "distance": 1,
    "panorama": "this.panorama_37531EF1_3C48_24CE_419B_1C397EE6D8F3"
-  },
-  {
-   "backwardYaw": 140.74,
-   "yaw": -60.24,
-   "class": "AdjacentPanorama",
-   "distance": 1,
-   "panorama": "this.panorama_375C06BB_3C48_6744_41C7_FA16047F7BCA"
   }
  ],
  "hfovMin": "135%",
@@ -3428,7 +3971,7 @@
  "pitch": 0,
  "partial": false,
  "class": "Panorama",
- "cardboardMenu": "this.Menu_29D61D92_3DCB_2BB5_41A0_F8F2195A9ED0",
+ "cardboardMenu": "this.Menu_68640B83_5E48_E09A_41CE_BC0D329F4571",
  "hfovMax": 130,
  "frames": [
   {
@@ -3708,6 +4251,58 @@
  ]
 },
 {
+ "automaticZoomSpeed": 10,
+ "initialPosition": {
+  "yaw": 133.23,
+  "class": "PanoramaCameraPosition",
+  "pitch": 0
+ },
+ "id": "camera_69BB8BFB_5E48_E06A_41C9_24E28730B655",
+ "class": "PanoramaCamera",
+ "initialSequence": {
+  "movements": [
+   {
+    "targetYaw": -122.61,
+    "pitchSpeed": 15.29,
+    "path": "shortest",
+    "targetPitch": -10.79,
+    "yawSpeed": 29.71,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": 164.93,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -4.54,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": 118,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -0.09,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": -46.41,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -10.02,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   }
+  ],
+  "restartMovementOnUserInteraction": false,
+  "class": "PanoramaCameraSequence"
+ }
+},
+{
  "rotationY": 0,
  "rotationX": 0,
  "yaw": -78,
@@ -3742,20 +4337,136 @@
   "class": "PanoramaCameraPosition",
   "pitch": 0
  },
- "id": "camera_2F772E55_3DCB_28BF_41B0_D870F98297CD",
+ "id": "camera_696B7DC6_5E48_E09A_41B5_2BC8D66C730A",
  "class": "PanoramaCamera",
- "initialSequence": "this.sequence_2F773E55_3DCB_28BF_41A4_48AD2A552AEB"
+ "initialSequence": {
+  "movements": [
+   {
+    "targetYaw": 158.97,
+    "pitchSpeed": 2.85,
+    "path": "shortest",
+    "targetPitch": -16.87,
+    "yawSpeed": 4.72,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": -37.85,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -12.07,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": -162.19,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -6.59,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   }
+  ],
+  "restartMovementOnUserInteraction": false,
+  "class": "PanoramaCameraSequence"
+ }
 },
 {
  "automaticZoomSpeed": 10,
  "initialPosition": {
-  "yaw": 132.24,
+  "yaw": 54.35,
   "class": "PanoramaCameraPosition",
-  "pitch": -3.27
+  "pitch": 0
+ },
+ "id": "camera_6921CD66_5E48_E19A_41C5_65630D08C992",
+ "class": "PanoramaCamera",
+ "initialSequence": {
+  "movements": [
+   {
+    "targetYaw": -122.61,
+    "pitchSpeed": 10.89,
+    "path": "shortest",
+    "targetPitch": -10.79,
+    "yawSpeed": 20.88,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": 164.93,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -4.54,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": 118,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -0.09,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": -46.41,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -10.02,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   }
+  ],
+  "restartMovementOnUserInteraction": false,
+  "class": "PanoramaCameraSequence"
+ }
+},
+{
+ "automaticZoomSpeed": 10,
+ "initialPosition": {
+  "yaw": -122.61,
+  "class": "PanoramaCameraPosition",
+  "pitch": -10.79
  },
  "id": "panorama_3754333A_3C48_1D4A_41B1_7783D3D5D7F6_camera",
  "class": "PanoramaCamera",
- "initialSequence": "this.sequence_1E5424AE_3DCB_E55A_41C2_1F50D285FF0C"
+ "initialSequence": {
+  "movements": [
+   {
+    "targetYaw": 164.93,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -4.54,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": 118,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -0.09,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": -46.41,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -10.02,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   }
+  ],
+  "restartMovementOnUserInteraction": false,
+  "class": "PanoramaCameraSequence"
+ }
 },
 {
  "id": "ImageResource_239CC38F_3C48_7C6C_41AC_C93095DF992E",
@@ -3820,101 +4531,131 @@
 {
  "automaticZoomSpeed": 10,
  "initialPosition": {
+  "yaw": -39.26,
+  "class": "PanoramaCameraPosition",
+  "pitch": 0
+ },
+ "id": "camera_69B10C1B_5E48_E7AA_41B6_83D444260672",
+ "class": "PanoramaCamera",
+ "initialSequence": {
+  "movements": [
+   {
+    "targetYaw": -17.69,
+    "pitchSpeed": 8.38,
+    "path": "shortest",
+    "targetPitch": -30.09,
+    "yawSpeed": 15.83,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": 57.03,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -0.09,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": -165.61,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -28.17,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": -92.31,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -13.44,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   }
+  ],
+  "restartMovementOnUserInteraction": false,
+  "class": "PanoramaCameraSequence"
+ }
+},
+{
+ "automaticZoomSpeed": 10,
+ "initialPosition": {
   "yaw": -41.87,
   "class": "PanoramaCameraPosition",
   "pitch": 0
  },
- "id": "camera_2F714E64_3DCB_289D_41BF_C231703FA046",
+ "id": "camera_69513D84_5E48_E09E_41C1_CDC69B525EFD",
  "class": "PanoramaCamera",
- "initialSequence": "this.sequence_2F717E64_3DCB_289D_41CE_AD655905143B"
+ "initialSequence": {
+  "movements": [
+   {
+    "targetYaw": -134.08,
+    "pitchSpeed": 19.08,
+    "path": "shortest",
+    "targetPitch": -1.27,
+    "yawSpeed": 37.34,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": -52.24,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -1.11,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   }
+  ],
+  "restartMovementOnUserInteraction": false,
+  "class": "PanoramaCameraSequence"
+ }
 },
 {
  "automaticZoomSpeed": 10,
  "initialPosition": {
-  "yaw": -96.54,
+  "yaw": 32.99,
   "class": "PanoramaCameraPosition",
   "pitch": 0
  },
- "id": "camera_2F7FAE38_3DCB_28F5_41B3_2A313B640BCA",
+ "id": "camera_691E1CE6_5E48_E09A_41C4_1C45CD4D87FB",
  "class": "PanoramaCamera",
- "initialSequence": "this.sequence_2F7FBE38_3DCB_28F5_419B_1800D936FF6A"
-},
-{
- "fontFamily": "Arial",
- "rollOverFontColor": "#FFFFFF",
- "selectedFontColor": "#FFFFFF",
- "children": [
-  {
-   "label": "1.Entrance",
-   "class": "MenuItem",
-   "click": "this.mainPlayList.set('selectedIndex', 0)"
-  },
-  {
-   "label": "2.Sitting Room",
-   "class": "MenuItem",
-   "click": "this.mainPlayList.set('selectedIndex', 1)"
-  },
-  {
-   "label": "3.Stairs Landing",
-   "class": "MenuItem",
-   "click": "this.mainPlayList.set('selectedIndex', 2)"
-  },
-  {
-   "label": "4.Kitchen",
-   "class": "MenuItem",
-   "click": "this.mainPlayList.set('selectedIndex', 3)"
-  },
-  {
-   "label": "5.Hallway",
-   "class": "MenuItem",
-   "click": "this.mainPlayList.set('selectedIndex', 4)"
-  },
-  {
-   "label": "6.Ground Floor Wet Shower & Toilet",
-   "class": "MenuItem",
-   "click": "this.mainPlayList.set('selectedIndex', 5)"
-  },
-  {
-   "label": "7.Back Garden",
-   "class": "MenuItem",
-   "click": "this.mainPlayList.set('selectedIndex', 6)"
-  },
-  {
-   "label": "8.Stairs",
-   "class": "MenuItem",
-   "click": "this.mainPlayList.set('selectedIndex', 7)"
-  },
-  {
-   "label": "9.Bedroom",
-   "class": "MenuItem",
-   "click": "this.mainPlayList.set('selectedIndex', 8)"
-  },
-  {
-   "label": "10.Ensuite Toilet",
-   "class": "MenuItem",
-   "click": "this.mainPlayList.set('selectedIndex', 9)"
-  }
- ],
- "label": "Media",
- "id": "Menu_29D61D92_3DCB_2BB5_41A0_F8F2195A9ED0",
- "backgroundColor": "#404040",
- "opacity": 0.4,
- "rollOverBackgroundColor": "#000000",
- "class": "Menu",
- "rollOverOpacity": 0.8,
- "selectedBackgroundColor": "#202020",
- "fontColor": "#FFFFFF"
-},
-{
- "automaticZoomSpeed": 10,
- "initialPosition": {
-  "yaw": -133.22,
-  "class": "PanoramaCameraPosition",
-  "pitch": 0
- },
- "id": "camera_29EE0DCA_3DCB_2B95_41B0_A7A7B9F9968A",
- "class": "PanoramaCamera",
- "initialSequence": "this.sequence_29EE2DCA_3DCB_2B95_41BA_04933BA6764E"
+ "initialSequence": {
+  "movements": [
+   {
+    "targetYaw": 158.97,
+    "pitchSpeed": 11.36,
+    "path": "shortest",
+    "targetPitch": -16.87,
+    "yawSpeed": 21.82,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": -37.85,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -12.07,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": -162.19,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -6.59,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   }
+  ],
+  "restartMovementOnUserInteraction": false,
+  "class": "PanoramaCameraSequence"
+ }
 },
 {
  "id": "ImageResource_239DC391_3C48_7C74_41CC_00D2078C4DE9",
@@ -3949,35 +4690,95 @@
 {
  "automaticZoomSpeed": 10,
  "initialPosition": {
-  "yaw": -31.57,
+  "yaw": -49.31,
   "class": "PanoramaCameraPosition",
   "pitch": 0
  },
- "id": "camera_2F3BEECC_3DCB_29AD_41CA_6EBF5CAFCE3C",
+ "id": "camera_69ED0CC6_5E48_E09A_41CE_1A2CBF625BDB",
  "class": "PanoramaCamera",
- "initialSequence": "this.sequence_2F3B9ECC_3DCB_29AD_41B3_04A5FD7D09E2"
+ "initialSequence": {
+  "movements": [
+   {
+    "targetYaw": -175.82,
+    "pitchSpeed": 31.89,
+    "path": "shortest",
+    "targetPitch": -6.49,
+    "yawSpeed": 63.06,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": -113.21,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -26.8,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": 126.91,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -13.44,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   },
+   {
+    "targetYaw": 18.67,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -7.62,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   }
+  ],
+  "restartMovementOnUserInteraction": false,
+  "class": "PanoramaCameraSequence"
+ }
 },
 {
  "automaticZoomSpeed": 10,
  "initialPosition": {
-  "yaw": 46.98,
+  "yaw": -134.08,
   "class": "PanoramaCameraPosition",
-  "pitch": 0
+  "pitch": -1.27
  },
- "id": "camera_29C06DAC_3DCB_2BED_41BE_DA01FC5F8548",
+ "id": "panorama_375DE19F_3C48_1D78_417D_FFF2AB368155_camera",
  "class": "PanoramaCamera",
- "initialSequence": "this.sequence_29C01DAC_3DCB_2BED_41C2_46A64FE9CF6F"
+ "initialSequence": {
+  "movements": [
+   {
+    "targetYaw": -52.24,
+    "pitchSpeed": 17.05,
+    "path": "shortest",
+    "targetPitch": -1.11,
+    "yawSpeed": 33.25,
+    "easing": "cubic_in_out",
+    "class": "TargetPanoramaCameraMovement"
+   }
+  ],
+  "restartMovementOnUserInteraction": false,
+  "class": "PanoramaCameraSequence"
+ }
 },
 {
- "automaticZoomSpeed": 10,
- "initialPosition": {
-  "yaw": -160.2,
-  "class": "PanoramaCameraPosition",
-  "pitch": 0
- },
- "id": "camera_29E40DD8_3DCB_2BB5_41C5_646F8FB7DC21",
- "class": "PanoramaCamera",
- "initialSequence": "this.sequence_29E42DD8_3DCB_2BB5_41CA_FF8819C21BF7"
+ "gyroscopeEnabled": true,
+ "buttonCardboardView": [
+  "this.IconButton_EF7806FA_E38F_8606_41E5_5C4557EBCACB",
+  "this.IconButton_1B9ADD00_16C4_0505_41B4_B043CA1AA270"
+ ],
+ "buttonToggleHotspots": "this.IconButton_EEEB3760_E38B_8603_41D6_FE6B11A3DA96",
+ "displayPlaybackBar": true,
+ "viewerArea": "this.MainViewer",
+ "id": "MainViewerPanoramaPlayer",
+ "touchControlMode": "drag_rotation",
+ "gyroscopeVerticalDraggingEnabled": true,
+ "class": "PanoramaPlayer",
+ "buttonToggleGyroscope": "this.IconButton_EE9FBAB2_E389_8E06_41D7_903ABEDD153A",
+ "mouseControlMode": "drag_rotation"
 },
 {
  "playbackBarHeadOpacity": 1,
@@ -4197,6 +4998,7 @@
  "borderRadius": 0,
  "gap": 10,
  "paddingBottom": 0,
+ "visible": false,
  "scrollBarWidth": 10,
  "propagateClick": true,
  "overflow": "visible"
@@ -4207,8 +5009,8 @@
  },
  "children": [
   "this.Container_1B99BD00_16C4_0505_41A4_A3C2452B0288",
-  "this.IconButton_1B9ADD00_16C4_0505_41B4_B043CA1AA270",
-  "this.ThumbnailList_3347054F_3DCB_18F2_41A6_2E7B91F17185"
+  "this.ThumbnailList_3347054F_3DCB_18F2_41A6_2E7B91F17185",
+  "this.IconButton_1B9ADD00_16C4_0505_41B4_B043CA1AA270"
  ],
  "layout": "absolute",
  "left": "0%",
@@ -4291,12 +5093,12 @@
 },
 {
  "id": "Image_1964F8AB_3DB8_6E81_41AF_2BD4A7EF9067",
- "left": "16.81%",
+ "left": "0%",
  "horizontalAlign": "center",
  "minHeight": 1,
  "shadow": false,
  "borderSize": 0,
- "right": "16.05%",
+ "right": "0%",
  "url": "skin/Image_1964F8AB_3DB8_6E81_41AF_2BD4A7EF9067.png",
  "minWidth": 1,
  "maxWidth": 1872,
@@ -4305,15 +5107,14 @@
  "verticalAlign": "middle",
  "paddingRight": 0,
  "paddingLeft": 0,
- "top": "36.15%",
+ "top": "19.6%",
  "click": "this.setComponentVisibility(this.Image_1964F8AB_3DB8_6E81_41AF_2BD4A7EF9067, true, 0, this.effect_18647AD7_3C48_22B6_41B0_45A8E5F85A17, 'showEffect', false); this.setComponentVisibility(this.Image_1964F8AB_3DB8_6E81_41AF_2BD4A7EF9067, false, 7000, this.effect_18641AD7_3C48_22B6_41A5_563FB35D86C6, 'hideEffect', false)",
  "paddingTop": 0,
  "class": "Image",
  "backgroundOpacity": 0,
  "borderRadius": 0,
  "paddingBottom": 0,
- "scaleMode": "fit_inside",
- "visible": false,
+ "scaleMode": "fit_outside",
  "propagateClick": false,
  "data": {
   "name": "Image61247"
@@ -4351,7 +5152,7 @@
  "visible": false,
  "propagateClick": false,
  "data": {
-  "name": "UIComponent4883"
+  "name": "UIComponent38434"
  }
 },
 {
@@ -4378,7 +5179,7 @@
  "visible": false,
  "propagateClick": false,
  "data": {
-  "name": "ZoomImage4884"
+  "name": "ZoomImage38435"
  }
 },
 {
@@ -4389,7 +5190,7 @@
   1
  ],
  "data": {
-  "name": "CloseButton4885"
+  "name": "CloseButton38436"
  },
  "layout": "horizontal",
  "id": "closeButtonPopupPanorama",
@@ -4501,331 +5302,11 @@
  }
 },
 {
- "restartMovementOnUserInteraction": false,
- "id": "sequence_29FBBDBC_3DCB_2BED_41AF_CF606A4CDAD6",
- "movements": [
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_in",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 323,
-   "yawSpeed": 7.96,
-   "easing": "linear",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_out",
-   "class": "DistancePanoramaCameraMovement"
-  }
- ],
- "class": "PanoramaCameraSequence"
-},
-{
- "width": 58,
- "id": "IconButton_EF7806FA_E38F_8606_41E5_5C4557EBCACB",
- "transparencyActive": true,
- "minHeight": 1,
- "horizontalAlign": "center",
- "shadow": false,
- "borderSize": 0,
- "minWidth": 1,
- "maxWidth": 58,
- "iconURL": "skin/IconButton_EF7806FA_E38F_8606_41E5_5C4557EBCACB.png",
- "maxHeight": 58,
- "verticalAlign": "middle",
- "paddingRight": 0,
- "paddingLeft": 0,
- "mode": "push",
- "height": 58,
- "paddingTop": 0,
- "class": "IconButton",
- "backgroundOpacity": 0,
- "borderRadius": 0,
- "paddingBottom": 0,
- "rollOverIconURL": "skin/IconButton_EF7806FA_E38F_8606_41E5_5C4557EBCACB_rollover.png",
- "visible": false,
- "cursor": "hand",
- "propagateClick": true,
- "data": {
-  "name": "IconButton VR"
- }
-},
-{
- "cursor": "hand",
- "id": "IconButton_1B9ADD00_16C4_0505_41B4_B043CA1AA270",
- "width": 100,
- "transparencyActive": true,
- "minHeight": 1,
- "horizontalAlign": "center",
- "shadow": false,
- "borderSize": 0,
- "right": 30,
- "minWidth": 1,
- "maxWidth": 49,
- "iconURL": "skin/IconButton_1B9ADD00_16C4_0505_41B4_B043CA1AA270.png",
- "maxHeight": 37,
- "bottom": 8,
- "verticalAlign": "middle",
- "paddingRight": 0,
- "paddingLeft": 0,
- "mode": "push",
- "height": 75,
- "paddingTop": 0,
- "class": "IconButton",
- "backgroundOpacity": 0,
- "borderRadius": 0,
- "paddingBottom": 0,
- "rollOverIconURL": "skin/IconButton_1B9ADD00_16C4_0505_41B4_B043CA1AA270_rollover.png",
- "pressedIconURL": "skin/IconButton_1B9ADD00_16C4_0505_41B4_B043CA1AA270_pressed.png",
- "propagateClick": true,
- "data": {
-  "name": "IconButton VR"
- }
-},
-{
- "width": 58,
- "id": "IconButton_EEEB3760_E38B_8603_41D6_FE6B11A3DA96",
- "transparencyActive": true,
- "minHeight": 1,
- "horizontalAlign": "center",
- "shadow": false,
- "borderSize": 0,
- "minWidth": 1,
- "maxWidth": 58,
- "iconURL": "skin/IconButton_EEEB3760_E38B_8603_41D6_FE6B11A3DA96.png",
- "maxHeight": 58,
- "verticalAlign": "middle",
- "paddingRight": 0,
- "paddingLeft": 0,
- "mode": "toggle",
- "height": 58,
- "paddingTop": 0,
- "class": "IconButton",
- "backgroundOpacity": 0,
- "borderRadius": 0,
- "paddingBottom": 0,
- "pressedIconURL": "skin/IconButton_EEEB3760_E38B_8603_41D6_FE6B11A3DA96_pressed.png",
- "cursor": "hand",
- "propagateClick": true,
- "data": {
-  "name": "IconButton HS "
- }
-},
-{
- "width": 58,
- "id": "IconButton_EE9FBAB2_E389_8E06_41D7_903ABEDD153A",
- "transparencyActive": true,
- "minHeight": 1,
- "horizontalAlign": "center",
- "shadow": false,
- "borderSize": 0,
- "minWidth": 1,
- "maxWidth": 58,
- "iconURL": "skin/IconButton_EE9FBAB2_E389_8E06_41D7_903ABEDD153A.png",
- "maxHeight": 58,
- "verticalAlign": "middle",
- "paddingRight": 0,
- "paddingLeft": 0,
- "mode": "toggle",
- "height": 58,
- "paddingTop": 0,
- "class": "IconButton",
- "backgroundOpacity": 0,
- "borderRadius": 0,
- "paddingBottom": 0,
- "pressedIconURL": "skin/IconButton_EE9FBAB2_E389_8E06_41D7_903ABEDD153A_pressed.png",
- "cursor": "hand",
- "propagateClick": true,
- "data": {
-  "name": "IconButton GYRO"
- }
-},
-{
- "restartMovementOnUserInteraction": false,
- "id": "sequence_2F659E81_3DCB_2997_41AC_E5E66668B974",
- "movements": [
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_in",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 323,
-   "yawSpeed": 7.96,
-   "easing": "linear",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_out",
-   "class": "DistancePanoramaCameraMovement"
-  }
- ],
- "class": "PanoramaCameraSequence"
-},
-{
- "restartMovementOnUserInteraction": false,
- "id": "sequence_2998EDE7_3DCB_2B9B_41C4_37975CE38CBF",
- "movements": [
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_in",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 323,
-   "yawSpeed": 7.96,
-   "easing": "linear",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_out",
-   "class": "DistancePanoramaCameraMovement"
-  }
- ],
- "class": "PanoramaCameraSequence"
-},
-{
- "restartMovementOnUserInteraction": false,
- "id": "sequence_1E57B4AE_3DCB_E55A_41C2_8A76B5098E3D",
- "movements": [
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_in",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 323,
-   "yawSpeed": 7.96,
-   "easing": "linear",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_out",
-   "class": "DistancePanoramaCameraMovement"
-  }
- ],
- "class": "PanoramaCameraSequence"
-},
-{
- "restartMovementOnUserInteraction": false,
- "id": "sequence_1E5454AC_3DCB_E55E_41BE_FACDA9B927FC",
- "movements": [
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_in",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 323,
-   "yawSpeed": 7.96,
-   "easing": "linear",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_out",
-   "class": "DistancePanoramaCameraMovement"
-  }
- ],
- "class": "PanoramaCameraSequence"
-},
-{
- "restartMovementOnUserInteraction": false,
- "id": "sequence_1E57F4AE_3DCB_E55A_41B4_653E7BE0B499",
- "movements": [
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_in",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 323,
-   "yawSpeed": 7.96,
-   "easing": "linear",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_out",
-   "class": "DistancePanoramaCameraMovement"
-  }
- ],
- "class": "PanoramaCameraSequence"
-},
-{
- "restartMovementOnUserInteraction": false,
- "id": "sequence_2F2E8EDA_3DCB_29B5_41B7_61344A183D18",
- "movements": [
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_in",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 323,
-   "yawSpeed": 7.96,
-   "easing": "linear",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_out",
-   "class": "DistancePanoramaCameraMovement"
-  }
- ],
- "class": "PanoramaCameraSequence"
-},
-{
- "restartMovementOnUserInteraction": false,
- "id": "sequence_1E57C4AE_3DCB_E55A_41A9_B65C0A5989CA",
- "movements": [
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_in",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 323,
-   "yawSpeed": 7.96,
-   "easing": "linear",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_out",
-   "class": "DistancePanoramaCameraMovement"
-  }
- ],
- "class": "PanoramaCameraSequence"
-},
-{
  "enabledInCardboard": true,
  "rollOverDisplay": false,
  "areas": [
   {
-   "click": "this.startPanoramaWithCamera(this.panorama_3754333A_3C48_1D4A_41B1_7783D3D5D7F6, this.camera_2F17BE9E_3DCB_29AD_4195_72F7A51415B3); this.mainPlayList.set('selectedIndex', 8)",
+   "click": "this.startPanoramaWithCamera(this.panorama_3754333A_3C48_1D4A_41B1_7783D3D5D7F6, this.camera_69BB8BFB_5E48_E06A_41C9_24E28730B655); this.mainPlayList.set('selectedIndex', 8)",
    "class": "HotspotPanoramaOverlayArea",
    "mapColor": "#FF0000"
   }
@@ -4923,36 +5404,11 @@
  ]
 },
 {
- "restartMovementOnUserInteraction": false,
- "id": "sequence_2F144E9E_3DCB_29AD_41C3_A8236A5D0B6B",
- "movements": [
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_in",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 323,
-   "yawSpeed": 7.96,
-   "easing": "linear",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_out",
-   "class": "DistancePanoramaCameraMovement"
-  }
- ],
- "class": "PanoramaCameraSequence"
-},
-{
  "enabledInCardboard": true,
  "rollOverDisplay": false,
  "areas": [
   {
-   "click": "this.startPanoramaWithCamera(this.panorama_375DE19F_3C48_1D78_417D_FFF2AB368155, this.camera_298FEDF6_3DCB_2B7D_41C5_D4703B671F02); this.mainPlayList.set('selectedIndex', 2)",
+   "click": "this.startPanoramaWithCamera(this.panorama_375DE19F_3C48_1D78_417D_FFF2AB368155, this.camera_690F3D04_5E48_E19F_41AD_39246CDA1D74); this.mainPlayList.set('selectedIndex', 2)",
    "class": "HotspotPanoramaOverlayArea",
    "mapColor": "#FF0000"
   }
@@ -4998,7 +5454,7 @@
  "rollOverDisplay": false,
  "areas": [
   {
-   "click": "this.startPanoramaWithCamera(this.panorama_375C3B2E_3C48_ED41_41B5_7A85BF4B4DA3, this.camera_2F7FAE38_3DCB_28F5_41B3_2A313B640BCA); this.mainPlayList.set('selectedIndex', 4)",
+   "click": "this.startPanoramaWithCamera(this.panorama_375C3B2E_3C48_ED41_41B5_7A85BF4B4DA3, this.camera_69013D23_5E48_E199_41CE_3BB875E139A2); this.mainPlayList.set('selectedIndex', 4)",
    "class": "HotspotPanoramaOverlayArea",
    "mapColor": "#FF0000"
   }
@@ -5040,86 +5496,11 @@
  ]
 },
 {
- "restartMovementOnUserInteraction": false,
- "id": "sequence_1E26C489_3DCB_E559_41A0_EEC60378071F",
- "movements": [
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_in",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 323,
-   "yawSpeed": 7.96,
-   "easing": "linear",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_out",
-   "class": "DistancePanoramaCameraMovement"
-  }
- ],
- "class": "PanoramaCameraSequence"
-},
-{
- "restartMovementOnUserInteraction": false,
- "id": "sequence_2F7BBE47_3DCB_289B_41CE_C4B5A26660D2",
- "movements": [
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_in",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 323,
-   "yawSpeed": 7.96,
-   "easing": "linear",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_out",
-   "class": "DistancePanoramaCameraMovement"
-  }
- ],
- "class": "PanoramaCameraSequence"
-},
-{
- "restartMovementOnUserInteraction": false,
- "id": "sequence_1E5784AE_3DCB_E55A_4180_B1417D025080",
- "movements": [
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_in",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 323,
-   "yawSpeed": 7.96,
-   "easing": "linear",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_out",
-   "class": "DistancePanoramaCameraMovement"
-  }
- ],
- "class": "PanoramaCameraSequence"
-},
-{
  "enabledInCardboard": true,
  "rollOverDisplay": false,
  "areas": [
   {
-   "click": "this.startPanoramaWithCamera(this.panorama_375C3B2E_3C48_ED41_41B5_7A85BF4B4DA3, this.camera_2F772E55_3DCB_28BF_41B0_D870F98297CD); this.mainPlayList.set('selectedIndex', 4)",
+   "click": "this.startPanoramaWithCamera(this.panorama_375C3B2E_3C48_ED41_41B5_7A85BF4B4DA3, this.camera_696B7DC6_5E48_E09A_41B5_2BC8D66C730A); this.mainPlayList.set('selectedIndex', 4)",
    "class": "HotspotPanoramaOverlayArea",
    "mapColor": "#FF0000"
   }
@@ -5161,86 +5542,11 @@
  ]
 },
 {
- "restartMovementOnUserInteraction": false,
- "id": "sequence_1E57E4AE_3DCB_E55A_41B6_A150DBF076A5",
- "movements": [
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_in",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 323,
-   "yawSpeed": 7.96,
-   "easing": "linear",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_out",
-   "class": "DistancePanoramaCameraMovement"
-  }
- ],
- "class": "PanoramaCameraSequence"
-},
-{
- "restartMovementOnUserInteraction": false,
- "id": "sequence_1E57A4AE_3DCB_E55A_41B0_5FF919411F6B",
- "movements": [
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_in",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 323,
-   "yawSpeed": 7.96,
-   "easing": "linear",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_out",
-   "class": "DistancePanoramaCameraMovement"
-  }
- ],
- "class": "PanoramaCameraSequence"
-},
-{
- "restartMovementOnUserInteraction": false,
- "id": "sequence_2F026EBC_3DCB_29ED_41BC_6BA0AC5A4A75",
- "movements": [
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_in",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 323,
-   "yawSpeed": 7.96,
-   "easing": "linear",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_out",
-   "class": "DistancePanoramaCameraMovement"
-  }
- ],
- "class": "PanoramaCameraSequence"
-},
-{
  "enabledInCardboard": true,
  "rollOverDisplay": false,
  "areas": [
   {
-   "click": "this.startPanoramaWithCamera(this.panorama_375DE19F_3C48_1D78_417D_FFF2AB368155, this.camera_29C06DAC_3DCB_2BED_41BE_DA01FC5F8548); this.mainPlayList.set('selectedIndex', 2)",
+   "click": "this.startPanoramaWithCamera(this.panorama_375DE19F_3C48_1D78_417D_FFF2AB368155, this.camera_6930FD45_5E48_E199_4197_633AC62DB136); this.mainPlayList.set('selectedIndex', 2)",
    "class": "HotspotPanoramaOverlayArea",
    "mapColor": "#FF0000"
   }
@@ -5286,7 +5592,7 @@
  "rollOverDisplay": false,
  "areas": [
   {
-   "click": "this.startPanoramaWithCamera(this.panorama_3754333A_3C48_1D4A_41B1_7783D3D5D7F6, this.camera_29FBADBC_3DCB_2BED_41CA_8BF918400B3E); this.mainPlayList.set('selectedIndex', 8)",
+   "click": "this.startPanoramaWithCamera(this.panorama_3754333A_3C48_1D4A_41B1_7783D3D5D7F6, this.camera_6921CD66_5E48_E19A_41C5_65630D08C992); this.mainPlayList.set('selectedIndex', 8)",
    "class": "HotspotPanoramaOverlayArea",
    "mapColor": "#FF0000"
   }
@@ -5328,36 +5634,11 @@
  ]
 },
 {
- "restartMovementOnUserInteraction": false,
- "id": "sequence_2F1C7E90_3DCB_29B5_41C9_9FE0553ECA24",
- "movements": [
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_in",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 323,
-   "yawSpeed": 7.96,
-   "easing": "linear",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_out",
-   "class": "DistancePanoramaCameraMovement"
-  }
- ],
- "class": "PanoramaCameraSequence"
-},
-{
  "enabledInCardboard": true,
  "rollOverDisplay": false,
  "areas": [
   {
-   "click": "this.startPanoramaWithCamera(this.panorama_37531EF1_3C48_24CE_419B_1C397EE6D8F3, this.camera_2F2EFEDA_3DCB_29B5_41C9_6318AE89C6E0); this.mainPlayList.set('selectedIndex', 1)",
+   "click": "this.startPanoramaWithCamera(this.panorama_37531EF1_3C48_24CE_419B_1C397EE6D8F3, this.camera_69ED0CC6_5E48_E09A_41CE_1A2CBF625BDB); this.mainPlayList.set('selectedIndex', 1)",
    "class": "HotspotPanoramaOverlayArea",
    "mapColor": "#FF0000"
   }
@@ -5403,7 +5684,7 @@
  "rollOverDisplay": false,
  "areas": [
   {
-   "click": "this.startPanoramaWithCamera(this.panorama_375C06BB_3C48_6744_41C7_FA16047F7BCA, this.camera_2F0F6EAE_3DCB_29ED_41BB_DCC7BCAE9773); this.mainPlayList.set('selectedIndex', 3)",
+   "click": "this.startPanoramaWithCamera(this.panorama_375C06BB_3C48_6744_41C7_FA16047F7BCA, this.camera_69917BBE_5E48_E0EA_41C4_2BE4247C1F43); this.mainPlayList.set('selectedIndex', 3)",
    "class": "HotspotPanoramaOverlayArea",
    "mapColor": "#FF0000"
   }
@@ -5449,7 +5730,7 @@
  "rollOverDisplay": false,
  "areas": [
   {
-   "click": "this.startPanoramaWithCamera(this.panorama_375C3D82_3C48_253F_41CE_1ED177B60F49, this.camera_2F3BEECC_3DCB_29AD_41CA_6EBF5CAFCE3C); this.mainPlayList.set('selectedIndex', 6)",
+   "click": "this.startPanoramaWithCamera(this.panorama_375C3D82_3C48_253F_41CE_1ED177B60F49, this.camera_69868BDB_5E48_E0AA_419F_F281CC279328); this.mainPlayList.set('selectedIndex', 6)",
    "class": "HotspotPanoramaOverlayArea",
    "mapColor": "#FF0000"
   }
@@ -5495,7 +5776,7 @@
  "rollOverDisplay": false,
  "areas": [
   {
-   "click": "this.startPanoramaWithCamera(this.panorama_375C231D_3C48_1D47_41B9_CCFAECF68156, this.camera_2F025EBC_3DCB_29ED_41B5_CF9C558E77CE); this.mainPlayList.set('selectedIndex', 5)",
+   "click": "this.startPanoramaWithCamera(this.panorama_375C231D_3C48_1D47_41B9_CCFAECF68156, this.camera_699A3B9C_5E48_E0AF_41C5_C853EAB8218E); this.mainPlayList.set('selectedIndex', 5)",
    "class": "HotspotPanoramaOverlayArea",
    "mapColor": "#FF0000"
   }
@@ -5541,7 +5822,7 @@
  "rollOverDisplay": false,
  "areas": [
   {
-   "click": "this.startPanoramaWithCamera(this.panorama_37547F1A_3C48_254B_41C3_3E7B58260973, this.camera_2F658E81_3DCB_2997_41A7_A032E6E24AAC); this.mainPlayList.set('selectedIndex', 7)",
+   "click": "this.startPanoramaWithCamera(this.panorama_37547F1A_3C48_254B_41C3_3E7B58260973, this.camera_69FABC9A_5E48_E0AA_41CB_8B61F7491C28); this.mainPlayList.set('selectedIndex', 7)",
    "class": "HotspotPanoramaOverlayArea",
    "mapColor": "#FF0000"
   }
@@ -5587,7 +5868,7 @@
  "rollOverDisplay": false,
  "areas": [
   {
-   "click": "this.startPanoramaWithCamera(this.panorama_3755B13A_3C48_7D57_41AA_CE54B1E89D6E, this.camera_2F1C5E90_3DCB_29B5_41BE_E65CEA3CDD4D); this.mainPlayList.set('selectedIndex', 9)",
+   "click": "this.startPanoramaWithCamera(this.panorama_3755B13A_3C48_7D57_41AA_CE54B1E89D6E, this.camera_69C9DC7A_5E48_E06B_41B4_024285233B9A); this.mainPlayList.set('selectedIndex', 9)",
    "class": "HotspotPanoramaOverlayArea",
    "mapColor": "#FF0000"
   }
@@ -5797,86 +6078,11 @@
  ]
 },
 {
- "restartMovementOnUserInteraction": false,
- "id": "sequence_2F0F7EAE_3DCB_29ED_41B3_9FC5EE7A1007",
- "movements": [
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_in",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 323,
-   "yawSpeed": 7.96,
-   "easing": "linear",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_out",
-   "class": "DistancePanoramaCameraMovement"
-  }
- ],
- "class": "PanoramaCameraSequence"
-},
-{
- "restartMovementOnUserInteraction": false,
- "id": "sequence_1E5404AE_3DCB_E55A_41B1_DB14260C3BFB",
- "movements": [
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_in",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 323,
-   "yawSpeed": 7.96,
-   "easing": "linear",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_out",
-   "class": "DistancePanoramaCameraMovement"
-  }
- ],
- "class": "PanoramaCameraSequence"
-},
-{
- "restartMovementOnUserInteraction": false,
- "id": "sequence_2F6DBE73_3DCB_297B_41C9_87D0A05DCD57",
- "movements": [
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_in",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 323,
-   "yawSpeed": 7.96,
-   "easing": "linear",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_out",
-   "class": "DistancePanoramaCameraMovement"
-  }
- ],
- "class": "PanoramaCameraSequence"
-},
-{
  "enabledInCardboard": true,
  "rollOverDisplay": false,
  "areas": [
   {
-   "click": "this.startPanoramaWithCamera(this.panorama_3795623B_3C48_FFA8_41C0_6D37BB1F7AA4, this.camera_2F6DAE73_3DCB_297B_41C3_8053C432E6B7); this.mainPlayList.set('selectedIndex', 0)",
+   "click": "this.startPanoramaWithCamera(this.panorama_3795623B_3C48_FFA8_41C0_6D37BB1F7AA4, this.camera_69409DA4_5E48_E09E_41CC_0D57829187D4); this.mainPlayList.set('selectedIndex', 0)",
    "class": "HotspotPanoramaOverlayArea",
    "mapColor": "#FF0000"
   }
@@ -5978,7 +6184,7 @@
  "rollOverDisplay": false,
  "areas": [
   {
-   "click": "this.startPanoramaWithCamera(this.panorama_375DE19F_3C48_1D78_417D_FFF2AB368155, this.camera_2F714E64_3DCB_289D_41BF_C231703FA046); this.mainPlayList.set('selectedIndex', 2)",
+   "click": "this.startPanoramaWithCamera(this.panorama_375DE19F_3C48_1D78_417D_FFF2AB368155, this.camera_69513D84_5E48_E09E_41C1_CDC69B525EFD); this.mainPlayList.set('selectedIndex', 2)",
    "class": "HotspotPanoramaOverlayArea",
    "mapColor": "#FF0000"
   }
@@ -6020,36 +6226,11 @@
  ]
 },
 {
- "restartMovementOnUserInteraction": false,
- "id": "sequence_298F8DF6_3DCB_2B7D_41C5_58A53F099B3F",
- "movements": [
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_in",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 323,
-   "yawSpeed": 7.96,
-   "easing": "linear",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_out",
-   "class": "DistancePanoramaCameraMovement"
-  }
- ],
- "class": "PanoramaCameraSequence"
-},
-{
  "enabledInCardboard": true,
  "rollOverDisplay": false,
  "areas": [
   {
-   "click": "this.startPanoramaWithCamera(this.panorama_375C3B2E_3C48_ED41_41B5_7A85BF4B4DA3, this.camera_2F7BAE47_3DCB_289B_41A1_7AD9D033BFE6); this.mainPlayList.set('selectedIndex', 4)",
+   "click": "this.startPanoramaWithCamera(this.panorama_375C3B2E_3C48_ED41_41B5_7A85BF4B4DA3, this.camera_691E1CE6_5E48_E09A_41C4_1C45CD4D87FB); this.mainPlayList.set('selectedIndex', 4)",
    "class": "HotspotPanoramaOverlayArea",
    "mapColor": "#FF0000"
   }
@@ -6095,7 +6276,7 @@
  "rollOverDisplay": false,
  "areas": [
   {
-   "click": "this.startPanoramaWithCamera(this.panorama_37547F1A_3C48_254B_41C3_3E7B58260973, this.camera_29EE0DCA_3DCB_2B95_41B0_A7A7B9F9968A); this.mainPlayList.set('selectedIndex', 7)",
+   "click": "this.startPanoramaWithCamera(this.panorama_37547F1A_3C48_254B_41C3_3E7B58260973, this.camera_69A50C3B_5E48_E7EA_41B5_6AA47C0D832C); this.mainPlayList.set('selectedIndex', 7)",
    "class": "HotspotPanoramaOverlayArea",
    "mapColor": "#FF0000"
   }
@@ -6141,7 +6322,7 @@
  "rollOverDisplay": false,
  "areas": [
   {
-   "click": "this.startPanoramaWithCamera(this.panorama_375C06BB_3C48_6744_41C7_FA16047F7BCA, this.camera_2998CDE7_3DCB_2B9B_41B4_15EE15D74D17); this.mainPlayList.set('selectedIndex', 3)",
+   "click": "this.startPanoramaWithCamera(this.panorama_375C06BB_3C48_6744_41C7_FA16047F7BCA, this.camera_69B10C1B_5E48_E7AA_41B6_83D444260672); this.mainPlayList.set('selectedIndex', 3)",
    "class": "HotspotPanoramaOverlayArea",
    "mapColor": "#FF0000"
   }
@@ -6187,7 +6368,7 @@
  "rollOverDisplay": false,
  "areas": [
   {
-   "click": "this.startPanoramaWithCamera(this.panorama_37531EF1_3C48_24CE_419B_1C397EE6D8F3, this.camera_29E40DD8_3DCB_2BB5_41C5_646F8FB7DC21); this.mainPlayList.set('selectedIndex', 1)",
+   "click": "this.startPanoramaWithCamera(this.panorama_37531EF1_3C48_24CE_419B_1C397EE6D8F3, this.camera_69D77C5B_5E48_E7A9_41CB_917EA12FA014); this.mainPlayList.set('selectedIndex', 1)",
    "class": "HotspotPanoramaOverlayArea",
    "mapColor": "#FF0000"
   }
@@ -6229,204 +6410,124 @@
  ]
 },
 {
- "restartMovementOnUserInteraction": false,
- "id": "sequence_2F773E55_3DCB_28BF_41A4_48AD2A552AEB",
- "movements": [
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_in",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 323,
-   "yawSpeed": 7.96,
-   "easing": "linear",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_out",
-   "class": "DistancePanoramaCameraMovement"
-  }
- ],
- "class": "PanoramaCameraSequence"
+ "width": 58,
+ "id": "IconButton_EF7806FA_E38F_8606_41E5_5C4557EBCACB",
+ "transparencyActive": true,
+ "minHeight": 1,
+ "horizontalAlign": "center",
+ "shadow": false,
+ "borderSize": 0,
+ "minWidth": 1,
+ "maxWidth": 58,
+ "iconURL": "skin/IconButton_EF7806FA_E38F_8606_41E5_5C4557EBCACB.png",
+ "maxHeight": 58,
+ "verticalAlign": "middle",
+ "paddingRight": 0,
+ "paddingLeft": 0,
+ "mode": "push",
+ "height": 58,
+ "paddingTop": 0,
+ "class": "IconButton",
+ "backgroundOpacity": 0,
+ "borderRadius": 0,
+ "paddingBottom": 0,
+ "rollOverIconURL": "skin/IconButton_EF7806FA_E38F_8606_41E5_5C4557EBCACB_rollover.png",
+ "visible": false,
+ "cursor": "hand",
+ "propagateClick": true,
+ "data": {
+  "name": "IconButton VR"
+ }
 },
 {
- "restartMovementOnUserInteraction": false,
- "id": "sequence_1E5424AE_3DCB_E55A_41C2_1F50D285FF0C",
- "movements": [
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_in",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 323,
-   "yawSpeed": 7.96,
-   "easing": "linear",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_out",
-   "class": "DistancePanoramaCameraMovement"
-  }
- ],
- "class": "PanoramaCameraSequence"
+ "cursor": "hand",
+ "id": "IconButton_1B9ADD00_16C4_0505_41B4_B043CA1AA270",
+ "width": 100,
+ "transparencyActive": true,
+ "minHeight": 1,
+ "horizontalAlign": "center",
+ "shadow": false,
+ "borderSize": 0,
+ "right": "0.24%",
+ "minWidth": 1,
+ "maxWidth": 49,
+ "iconURL": "skin/IconButton_1B9ADD00_16C4_0505_41B4_B043CA1AA270.png",
+ "maxHeight": 37,
+ "bottom": "2.54%",
+ "verticalAlign": "middle",
+ "paddingRight": 0,
+ "paddingLeft": 0,
+ "mode": "push",
+ "height": 75,
+ "paddingTop": 0,
+ "class": "IconButton",
+ "backgroundOpacity": 0,
+ "borderRadius": 0,
+ "paddingBottom": 0,
+ "rollOverIconURL": "skin/IconButton_1B9ADD00_16C4_0505_41B4_B043CA1AA270_rollover.png",
+ "pressedIconURL": "skin/IconButton_1B9ADD00_16C4_0505_41B4_B043CA1AA270_pressed.png",
+ "propagateClick": true,
+ "data": {
+  "name": "IconButton VR"
+ }
 },
 {
- "restartMovementOnUserInteraction": false,
- "id": "sequence_2F717E64_3DCB_289D_41CE_AD655905143B",
- "movements": [
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_in",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 323,
-   "yawSpeed": 7.96,
-   "easing": "linear",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_out",
-   "class": "DistancePanoramaCameraMovement"
-  }
- ],
- "class": "PanoramaCameraSequence"
+ "width": 58,
+ "id": "IconButton_EEEB3760_E38B_8603_41D6_FE6B11A3DA96",
+ "transparencyActive": true,
+ "minHeight": 1,
+ "horizontalAlign": "center",
+ "shadow": false,
+ "borderSize": 0,
+ "minWidth": 1,
+ "maxWidth": 58,
+ "iconURL": "skin/IconButton_EEEB3760_E38B_8603_41D6_FE6B11A3DA96.png",
+ "maxHeight": 58,
+ "verticalAlign": "middle",
+ "paddingRight": 0,
+ "paddingLeft": 0,
+ "mode": "toggle",
+ "height": 58,
+ "paddingTop": 0,
+ "class": "IconButton",
+ "backgroundOpacity": 0,
+ "borderRadius": 0,
+ "paddingBottom": 0,
+ "pressedIconURL": "skin/IconButton_EEEB3760_E38B_8603_41D6_FE6B11A3DA96_pressed.png",
+ "cursor": "hand",
+ "propagateClick": true,
+ "data": {
+  "name": "IconButton HS "
+ }
 },
 {
- "restartMovementOnUserInteraction": false,
- "id": "sequence_2F7FBE38_3DCB_28F5_419B_1800D936FF6A",
- "movements": [
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_in",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 323,
-   "yawSpeed": 7.96,
-   "easing": "linear",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_out",
-   "class": "DistancePanoramaCameraMovement"
-  }
- ],
- "class": "PanoramaCameraSequence"
-},
-{
- "restartMovementOnUserInteraction": false,
- "id": "sequence_29EE2DCA_3DCB_2B95_41BA_04933BA6764E",
- "movements": [
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_in",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 323,
-   "yawSpeed": 7.96,
-   "easing": "linear",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_out",
-   "class": "DistancePanoramaCameraMovement"
-  }
- ],
- "class": "PanoramaCameraSequence"
-},
-{
- "restartMovementOnUserInteraction": false,
- "id": "sequence_2F3B9ECC_3DCB_29AD_41B3_04A5FD7D09E2",
- "movements": [
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_in",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 323,
-   "yawSpeed": 7.96,
-   "easing": "linear",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_out",
-   "class": "DistancePanoramaCameraMovement"
-  }
- ],
- "class": "PanoramaCameraSequence"
-},
-{
- "restartMovementOnUserInteraction": false,
- "id": "sequence_29C01DAC_3DCB_2BED_41C2_46A64FE9CF6F",
- "movements": [
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_in",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 323,
-   "yawSpeed": 7.96,
-   "easing": "linear",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_out",
-   "class": "DistancePanoramaCameraMovement"
-  }
- ],
- "class": "PanoramaCameraSequence"
-},
-{
- "restartMovementOnUserInteraction": false,
- "id": "sequence_29E42DD8_3DCB_2BB5_41CA_FF8819C21BF7",
- "movements": [
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_in",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 323,
-   "yawSpeed": 7.96,
-   "easing": "linear",
-   "class": "DistancePanoramaCameraMovement"
-  },
-  {
-   "yawDelta": 18.5,
-   "yawSpeed": 7.96,
-   "easing": "cubic_out",
-   "class": "DistancePanoramaCameraMovement"
-  }
- ],
- "class": "PanoramaCameraSequence"
+ "width": 58,
+ "id": "IconButton_EE9FBAB2_E389_8E06_41D7_903ABEDD153A",
+ "transparencyActive": true,
+ "minHeight": 1,
+ "horizontalAlign": "center",
+ "shadow": false,
+ "borderSize": 0,
+ "minWidth": 1,
+ "maxWidth": 58,
+ "iconURL": "skin/IconButton_EE9FBAB2_E389_8E06_41D7_903ABEDD153A.png",
+ "maxHeight": 58,
+ "verticalAlign": "middle",
+ "paddingRight": 0,
+ "paddingLeft": 0,
+ "mode": "toggle",
+ "height": 58,
+ "paddingTop": 0,
+ "class": "IconButton",
+ "backgroundOpacity": 0,
+ "borderRadius": 0,
+ "paddingBottom": 0,
+ "pressedIconURL": "skin/IconButton_EE9FBAB2_E389_8E06_41D7_903ABEDD153A_pressed.png",
+ "cursor": "hand",
+ "propagateClick": true,
+ "data": {
+  "name": "IconButton GYRO"
+ }
 },
 {
  "data": {
@@ -6474,6 +6575,8 @@
   "this.IconButton_EE9FBAB2_E389_8E06_41D7_903ABEDD153A",
   "this.IconButton_EED073D3_E38A_9E06_41E1_6CCC9722545D",
   "this.IconButton_EEEB3760_E38B_8603_41D6_FE6B11A3DA96",
+  "this.IconButton_6D45AFD7_5E3B_2081_41CA_B2A66CEB2A9D",
+  "this.IconButton_6DDB4B4B_5E4B_E186_41C5_A4BC80E21055",
   "this.IconButton_EEFF957A_E389_9A06_41E1_2AD21904F8C0"
  ],
  "layout": "vertical",
@@ -6983,6 +7086,64 @@
  }
 },
 {
+ "width": 42,
+ "id": "IconButton_6D45AFD7_5E3B_2081_41CA_B2A66CEB2A9D",
+ "transparencyActive": false,
+ "minHeight": 1,
+ "horizontalAlign": "center",
+ "shadow": false,
+ "borderSize": 0,
+ "minWidth": 1,
+ "maxWidth": 42,
+ "iconURL": "skin/IconButton_6D45AFD7_5E3B_2081_41CA_B2A66CEB2A9D.png",
+ "maxHeight": 42,
+ "verticalAlign": "middle",
+ "paddingRight": 0,
+ "paddingLeft": 0,
+ "mode": "push",
+ "height": 42,
+ "click": "this.shareFacebook('https://londonshoot.com'); this.openLink('https://www.facebook.com/profile.php?id=100066450825857', '_blank')",
+ "paddingTop": 0,
+ "class": "IconButton",
+ "backgroundOpacity": 0,
+ "borderRadius": 0,
+ "paddingBottom": 0,
+ "cursor": "hand",
+ "propagateClick": false,
+ "data": {
+  "name": "IconButton2416"
+ }
+},
+{
+ "width": 100,
+ "id": "IconButton_6DDB4B4B_5E4B_E186_41C5_A4BC80E21055",
+ "transparencyActive": false,
+ "minHeight": 1,
+ "horizontalAlign": "center",
+ "shadow": false,
+ "borderSize": 0,
+ "minWidth": 1,
+ "maxWidth": 100,
+ "iconURL": "skin/IconButton_6DDB4B4B_5E4B_E186_41C5_A4BC80E21055.png",
+ "maxHeight": 100,
+ "verticalAlign": "middle",
+ "paddingRight": 0,
+ "paddingLeft": 0,
+ "mode": "push",
+ "height": 100,
+ "click": "this.openLink('https://londonshoot.com', '_blank')",
+ "paddingTop": 0,
+ "class": "IconButton",
+ "backgroundOpacity": 0,
+ "borderRadius": 0,
+ "paddingBottom": 0,
+ "cursor": "hand",
+ "propagateClick": false,
+ "data": {
+  "name": "IconButton36150"
+ }
+},
+{
  "backgroundColorRatios": [
   0,
   1
@@ -7056,13 +7217,13 @@
  "rollOverItemThumbnailShadowHorizontalLength": 8,
  "itemHorizontalAlign": "center",
  "rollOverItemThumbnailShadowVerticalLength": 0,
- "itemOpacity": 1,
+ "rollOverItemThumbnailShadowBlurRadius": 0,
  "itemBackgroundOpacity": 0,
  "selectedItemLabelFontColor": "#04A3E1",
  "itemLabelPosition": "bottom",
  "backgroundOpacity": 0.05,
  "height": "100%",
- "rollOverItemThumbnailShadowBlurRadius": 0,
+ "itemOpacity": 1,
  "class": "ThumbnailGrid",
  "itemThumbnailBorderRadius": 0,
  "itemPaddingTop": 3,
@@ -7170,7 +7331,7 @@
   "name": "IconButton X"
  }
 }],
- "start": "this.playAudioList([this.audio_209203AA_3C48_E3C0_41A4_E154309C9655]); this.init(); this.visibleComponentsIfPlayerFlagEnabled([this.IconButton_EE9FBAB2_E389_8E06_41D7_903ABEDD153A], 'gyroscopeAvailable'); this.syncPlaylists([this.ThumbnailList_3347054F_3DCB_18F2_41A6_2E7B91F17185_playlist,this.ThumbnailList_034EDD7A_0D3B_3991_41A5_D706671923C0_playlist,this.mainPlayList]); var self = this; this.autotriggerAtStart(this.mainPlayList, function(){ self.Image_1964F8AB_3DB8_6E81_41AF_2BD4A7EF9067.trigger('click') }, true); if(!this.get('fullscreenAvailable')) { [this.IconButton_EEFF957A_E389_9A06_41E1_2AD21904F8C0].forEach(function(component) { component.set('visible', false); }) }",
+ "start": "this.playAudioList([this.audio_66CE8A0E_5E5F_2394_41CA_6EE52C9FFEDF]); this.init(); this.visibleComponentsIfPlayerFlagEnabled([this.IconButton_EE9FBAB2_E389_8E06_41D7_903ABEDD153A], 'gyroscopeAvailable'); this.syncPlaylists([this.ThumbnailList_3347054F_3DCB_18F2_41A6_2E7B91F17185_playlist,this.ThumbnailList_034EDD7A_0D3B_3991_41A5_D706671923C0_playlist,this.mainPlayList]); var self = this; this.autotriggerAtStart(this.mainPlayList, function(){ self.Image_1964F8AB_3DB8_6E81_41AF_2BD4A7EF9067.trigger('click') }, true); if(!this.get('fullscreenAvailable')) { [this.IconButton_EEFF957A_E389_9A06_41E1_2AD21904F8C0].forEach(function(component) { component.set('visible', false); }) }",
  "data": {
   "name": "Player468"
  },
